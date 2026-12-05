@@ -1,22 +1,763 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://mulberrysamos.com/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://mulberrysamos.com/stays/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://mulberrysamos.com/stays/pyramus/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://mulberrysamos.com/stays/thisbe/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://mulberrysamos.com/stays/mulberry-lane/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://mulberrysamos.com/stays/mulberry-court/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://mulberrysamos.com/booking/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://mulberrysamos.com/location/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://mulberrysamos.com/contact/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://mulberrysamos.com/terms/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://mulberrysamos.com/privacy/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://mulberrysamos.com/journal/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://mulberrysamos.com/journal/before-you-arrive/</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://mulberrysamos.com/journal/climate-resilience-fee/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://mulberrysamos.com/journal/kokkari-my-village/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://mulberrysamos.com/journal/last-minute-samos/</loc><lastmod>2026-11-14</lastmod></url>
-  <url><loc>https://mulberrysamos.com/journal/short-stays-kokkari/</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://mulberrysamos.com/journal/where-to-eat-in-kokkari/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://mulberrysamos.com/journal/why-book-direct/</loc><lastmod>2026-12-01</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://mulberrysamos.com/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/el/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/tr/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/de/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/nl/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/booking/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/booking/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/booking/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/booking/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/booking/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/booking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/booking/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/el/booking/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/booking/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/booking/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/booking/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/booking/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/booking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/booking/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/tr/booking/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/booking/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/booking/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/booking/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/booking/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/booking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/booking/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/de/booking/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/booking/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/booking/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/booking/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/booking/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/booking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/booking/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/nl/booking/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/booking/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/booking/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/booking/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/booking/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/booking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/booking/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/stays/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/stays/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/stays/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/stays/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/stays/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/stays/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/stays/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/el/stays/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/stays/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/stays/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/stays/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/stays/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/stays/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/stays/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/tr/stays/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/stays/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/stays/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/stays/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/stays/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/stays/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/stays/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/de/stays/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/stays/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/stays/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/stays/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/stays/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/stays/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/stays/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/nl/stays/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/stays/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/stays/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/stays/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/stays/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/stays/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/stays/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/stays/pyramus/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/stays/pyramus/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/stays/pyramus/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/stays/pyramus/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/stays/pyramus/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/stays/pyramus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/stays/pyramus/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/el/stays/pyramus/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/stays/pyramus/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/stays/pyramus/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/stays/pyramus/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/stays/pyramus/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/stays/pyramus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/stays/pyramus/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/tr/stays/pyramus/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/stays/pyramus/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/stays/pyramus/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/stays/pyramus/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/stays/pyramus/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/stays/pyramus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/stays/pyramus/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/de/stays/pyramus/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/stays/pyramus/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/stays/pyramus/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/stays/pyramus/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/stays/pyramus/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/stays/pyramus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/stays/pyramus/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/nl/stays/pyramus/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/stays/pyramus/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/stays/pyramus/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/stays/pyramus/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/stays/pyramus/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/stays/pyramus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/stays/pyramus/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/stays/thisbe/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/stays/thisbe/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/stays/thisbe/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/stays/thisbe/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/stays/thisbe/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/stays/thisbe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/stays/thisbe/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/el/stays/thisbe/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/stays/thisbe/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/stays/thisbe/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/stays/thisbe/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/stays/thisbe/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/stays/thisbe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/stays/thisbe/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/tr/stays/thisbe/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/stays/thisbe/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/stays/thisbe/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/stays/thisbe/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/stays/thisbe/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/stays/thisbe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/stays/thisbe/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/de/stays/thisbe/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/stays/thisbe/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/stays/thisbe/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/stays/thisbe/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/stays/thisbe/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/stays/thisbe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/stays/thisbe/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/nl/stays/thisbe/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/stays/thisbe/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/stays/thisbe/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/stays/thisbe/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/stays/thisbe/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/stays/thisbe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/stays/thisbe/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/stays/mulberry-lane/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/stays/mulberry-lane/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/stays/mulberry-lane/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/stays/mulberry-lane/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/stays/mulberry-lane/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/stays/mulberry-lane/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/stays/mulberry-lane/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/el/stays/mulberry-lane/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/stays/mulberry-lane/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/stays/mulberry-lane/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/stays/mulberry-lane/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/stays/mulberry-lane/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/stays/mulberry-lane/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/stays/mulberry-lane/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/tr/stays/mulberry-lane/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/stays/mulberry-lane/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/stays/mulberry-lane/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/stays/mulberry-lane/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/stays/mulberry-lane/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/stays/mulberry-lane/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/stays/mulberry-lane/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/de/stays/mulberry-lane/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/stays/mulberry-lane/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/stays/mulberry-lane/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/stays/mulberry-lane/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/stays/mulberry-lane/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/stays/mulberry-lane/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/stays/mulberry-lane/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/nl/stays/mulberry-lane/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/stays/mulberry-lane/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/stays/mulberry-lane/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/stays/mulberry-lane/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/stays/mulberry-lane/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/stays/mulberry-lane/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/stays/mulberry-lane/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/stays/mulberry-court/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/stays/mulberry-court/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/stays/mulberry-court/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/stays/mulberry-court/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/stays/mulberry-court/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/stays/mulberry-court/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/stays/mulberry-court/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/el/stays/mulberry-court/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/stays/mulberry-court/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/stays/mulberry-court/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/stays/mulberry-court/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/stays/mulberry-court/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/stays/mulberry-court/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/stays/mulberry-court/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/tr/stays/mulberry-court/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/stays/mulberry-court/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/stays/mulberry-court/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/stays/mulberry-court/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/stays/mulberry-court/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/stays/mulberry-court/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/stays/mulberry-court/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/de/stays/mulberry-court/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/stays/mulberry-court/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/stays/mulberry-court/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/stays/mulberry-court/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/stays/mulberry-court/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/stays/mulberry-court/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/stays/mulberry-court/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/nl/stays/mulberry-court/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/stays/mulberry-court/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/stays/mulberry-court/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/stays/mulberry-court/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/stays/mulberry-court/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/stays/mulberry-court/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/stays/mulberry-court/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/location/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/location/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/location/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/location/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/location/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/location/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/location/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/el/location/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/location/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/location/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/location/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/location/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/location/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/location/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/tr/location/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/location/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/location/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/location/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/location/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/location/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/location/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/de/location/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/location/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/location/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/location/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/location/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/location/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/location/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/nl/location/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/location/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/location/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/location/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/location/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/location/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/location/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/contact/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/contact/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/contact/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/contact/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/el/contact/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/contact/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/contact/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/contact/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/tr/contact/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/contact/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/contact/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/contact/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/de/contact/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/contact/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/contact/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/contact/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/nl/contact/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/contact/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/contact/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/contact/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/terms/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/terms/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/terms/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/el/terms/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/terms/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/terms/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/tr/terms/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/terms/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/terms/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/de/terms/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/terms/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/terms/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/nl/terms/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/terms/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/terms/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/privacy/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/privacy/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/el/privacy/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/privacy/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/tr/privacy/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/privacy/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/de/privacy/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/privacy/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/nl/privacy/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/privacy/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/journal/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/el/journal/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/tr/journal/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/de/journal/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/nl/journal/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/journal/before-you-arrive/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/before-you-arrive/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/before-you-arrive/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/before-you-arrive/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/before-you-arrive/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/before-you-arrive/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/before-you-arrive/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/el/journal/before-you-arrive/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/before-you-arrive/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/before-you-arrive/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/before-you-arrive/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/before-you-arrive/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/before-you-arrive/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/before-you-arrive/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/tr/journal/before-you-arrive/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/before-you-arrive/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/before-you-arrive/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/before-you-arrive/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/before-you-arrive/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/before-you-arrive/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/before-you-arrive/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/de/journal/before-you-arrive/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/before-you-arrive/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/before-you-arrive/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/before-you-arrive/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/before-you-arrive/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/before-you-arrive/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/before-you-arrive/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/nl/journal/before-you-arrive/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/before-you-arrive/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/before-you-arrive/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/before-you-arrive/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/before-you-arrive/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/before-you-arrive/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/before-you-arrive/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/journal/climate-resilience-fee/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/climate-resilience-fee/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/climate-resilience-fee/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/climate-resilience-fee/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/climate-resilience-fee/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/climate-resilience-fee/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/climate-resilience-fee/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/el/journal/climate-resilience-fee/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/climate-resilience-fee/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/climate-resilience-fee/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/climate-resilience-fee/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/climate-resilience-fee/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/climate-resilience-fee/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/climate-resilience-fee/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/tr/journal/climate-resilience-fee/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/climate-resilience-fee/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/climate-resilience-fee/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/climate-resilience-fee/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/climate-resilience-fee/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/climate-resilience-fee/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/climate-resilience-fee/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/de/journal/climate-resilience-fee/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/climate-resilience-fee/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/climate-resilience-fee/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/climate-resilience-fee/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/climate-resilience-fee/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/climate-resilience-fee/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/climate-resilience-fee/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/nl/journal/climate-resilience-fee/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/climate-resilience-fee/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/climate-resilience-fee/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/climate-resilience-fee/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/climate-resilience-fee/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/climate-resilience-fee/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/climate-resilience-fee/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/journal/kokkari-my-village/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/kokkari-my-village/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/kokkari-my-village/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/kokkari-my-village/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/kokkari-my-village/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/kokkari-my-village/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/kokkari-my-village/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/el/journal/kokkari-my-village/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/kokkari-my-village/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/kokkari-my-village/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/kokkari-my-village/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/kokkari-my-village/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/kokkari-my-village/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/kokkari-my-village/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/tr/journal/kokkari-my-village/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/kokkari-my-village/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/kokkari-my-village/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/kokkari-my-village/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/kokkari-my-village/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/kokkari-my-village/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/kokkari-my-village/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/de/journal/kokkari-my-village/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/kokkari-my-village/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/kokkari-my-village/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/kokkari-my-village/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/kokkari-my-village/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/kokkari-my-village/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/kokkari-my-village/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/nl/journal/kokkari-my-village/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/kokkari-my-village/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/kokkari-my-village/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/kokkari-my-village/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/kokkari-my-village/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/kokkari-my-village/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/kokkari-my-village/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/journal/last-minute-samos/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/last-minute-samos/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/last-minute-samos/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/last-minute-samos/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/last-minute-samos/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/last-minute-samos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/last-minute-samos/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/el/journal/last-minute-samos/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/last-minute-samos/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/last-minute-samos/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/last-minute-samos/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/last-minute-samos/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/last-minute-samos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/last-minute-samos/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/tr/journal/last-minute-samos/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/last-minute-samos/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/last-minute-samos/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/last-minute-samos/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/last-minute-samos/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/last-minute-samos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/last-minute-samos/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/de/journal/last-minute-samos/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/last-minute-samos/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/last-minute-samos/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/last-minute-samos/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/last-minute-samos/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/last-minute-samos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/last-minute-samos/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/nl/journal/last-minute-samos/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/last-minute-samos/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/last-minute-samos/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/last-minute-samos/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/last-minute-samos/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/last-minute-samos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/last-minute-samos/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/journal/short-stays-kokkari/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/short-stays-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/short-stays-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/short-stays-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/short-stays-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/short-stays-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/short-stays-kokkari/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/el/journal/short-stays-kokkari/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/short-stays-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/short-stays-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/short-stays-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/short-stays-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/short-stays-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/short-stays-kokkari/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/tr/journal/short-stays-kokkari/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/short-stays-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/short-stays-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/short-stays-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/short-stays-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/short-stays-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/short-stays-kokkari/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/de/journal/short-stays-kokkari/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/short-stays-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/short-stays-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/short-stays-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/short-stays-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/short-stays-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/short-stays-kokkari/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/nl/journal/short-stays-kokkari/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/short-stays-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/short-stays-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/short-stays-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/short-stays-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/short-stays-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/short-stays-kokkari/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/journal/where-to-eat-in-kokkari/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/where-to-eat-in-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/where-to-eat-in-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/where-to-eat-in-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/where-to-eat-in-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/where-to-eat-in-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/where-to-eat-in-kokkari/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/el/journal/where-to-eat-in-kokkari/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/where-to-eat-in-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/where-to-eat-in-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/where-to-eat-in-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/where-to-eat-in-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/where-to-eat-in-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/where-to-eat-in-kokkari/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/tr/journal/where-to-eat-in-kokkari/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/where-to-eat-in-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/where-to-eat-in-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/where-to-eat-in-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/where-to-eat-in-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/where-to-eat-in-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/where-to-eat-in-kokkari/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/de/journal/where-to-eat-in-kokkari/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/where-to-eat-in-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/where-to-eat-in-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/where-to-eat-in-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/where-to-eat-in-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/where-to-eat-in-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/where-to-eat-in-kokkari/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/nl/journal/where-to-eat-in-kokkari/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/where-to-eat-in-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/where-to-eat-in-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/where-to-eat-in-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/where-to-eat-in-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/where-to-eat-in-kokkari/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/where-to-eat-in-kokkari/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/journal/why-book-direct/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/why-book-direct/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/why-book-direct/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/why-book-direct/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/why-book-direct/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/why-book-direct/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/why-book-direct/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/el/journal/why-book-direct/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/why-book-direct/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/why-book-direct/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/why-book-direct/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/why-book-direct/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/why-book-direct/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/why-book-direct/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/tr/journal/why-book-direct/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/why-book-direct/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/why-book-direct/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/why-book-direct/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/why-book-direct/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/why-book-direct/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/why-book-direct/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/de/journal/why-book-direct/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/why-book-direct/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/why-book-direct/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/why-book-direct/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/why-book-direct/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/why-book-direct/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/why-book-direct/"/>
+  </url>
+  <url><loc>https://mulberrysamos.com/nl/journal/why-book-direct/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulberrysamos.com/journal/why-book-direct/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mulberrysamos.com/el/journal/why-book-direct/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mulberrysamos.com/tr/journal/why-book-direct/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mulberrysamos.com/de/journal/why-book-direct/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mulberrysamos.com/nl/journal/why-book-direct/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulberrysamos.com/journal/why-book-direct/"/>
+  </url>
 </urlset>
